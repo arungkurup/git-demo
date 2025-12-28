@@ -1,1 +1,2 @@
 Hello from Master Branch
+ This line is added in the feature branch
